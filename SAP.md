@@ -22,7 +22,7 @@ Ten years later, the company branched out into three markets of the future: mobi
 
 To rapidly become a key player in these new domains, SAP acquired some of its competitors
 - Business Objects
-- Sybase
+- Sybase (2010)
 - Ariba
 - SuccessFactors
 - Fieldglass
