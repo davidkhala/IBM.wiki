@@ -1,0 +1,3 @@
+# IBM i 
+
+https://www.ibm.com/blogs/think/tw-zh/2021/09/30/%E5%85%A8%E6%96%B0%E4%B8%80%E4%BB%A3-ibm-power-%E4%B8%8A%E5%B8%82%EF%BC%8C%E7%82%BA%E4%BB%80%E9%BA%BC-ibm-i-%E7%B3%BB%E7%B5%B1%E4%BE%9D%E7%84%B6%E8%88%88%E7%9B%9B%E4%B8%8D%E5%B7%B2%EF%BC%9F/
