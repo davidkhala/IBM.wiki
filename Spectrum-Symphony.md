@@ -1,6 +1,7 @@
 # Community Edition
-A Docker image of IBM Spectrum Symphony, hosted on the public Docker repository,
-- is available for you to install and deploy IBM Spectrum Symphony within Docker containers. This Docker image, known as IBM Spectrum Symphony Community Edition, is a free offering that provides the full functionality of IBM Spectrum Symphony Advanced Edition, but only for a cluster of up to 64 cores. It also does not include IBM Support that is tied to licensed software.
+A Docker image of IBM Spectrum Symphony, hosted on the [public Docker repository](https://hub.docker.com/r/ibmcom/spectrum-symphony)
+- a free offering that provides the full functionality of IBM Spectrum Symphony Advanced Edition, but only for a cluster of up to 64 cores.
+
 
 # Developer Edition
 
