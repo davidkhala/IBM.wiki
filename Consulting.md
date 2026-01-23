@@ -13,7 +13,7 @@
 - acquired by IBM AST in 2024
 - HCM focus
 ## Applications Software Technology ([AST](https://www.ibm.com/consulting/ast))
-- acquired by 2022
+- acquired in 2022
 - Enterprise Resource Planning (ERP) modernization and public sector (i.e K-12 Edu. Center of Excellence) transformation focus
 
 # Tools
