@@ -3,15 +3,17 @@
 - 6,500 Oracle projects
 
 ## [Accelalpha](https://www.ibm.com/consulting/accelalpha)
-- acquired
+- acquired in 2024
 - leading in supply chain transformation with Oracle Cloud (Apps)
   - ERP / EPM / CX / HCM / SCM / CPQ (Configure Price Quote ) / GTM / OTM 
   - Industries: Manufacturing, Warehouse Management System (WMS), IoT / Subscription Management / Account Reconciliation Cloud Service (ARCS)
   - e2e: strategy, design, deployment and support
 
 ## Symatrix
+- acquired by IBM AST in 2024
 - HCM focus
 ## Applications Software Technology ([AST](https://www.ibm.com/consulting/ast))
+- acquired by 2022
 - Enterprise Resource Planning (ERP) modernization and public sector (i.e K-12 Edu. Center of Excellence) transformation focus
 
 # Tools
