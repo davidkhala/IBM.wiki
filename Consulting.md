@@ -20,3 +20,8 @@
 # Tools
 - [Red Hat OpenShift Virtualization on OCI bare metal](https://www.ibm.com/downloads/documents/us-en/12f5a7380abbbe36)
 - [IBM RapidMove for Oracle Cloud](https://www.ibm.com/downloads/documents/us-en/107a02e95348fefc)
+
+# [Garage](https://www.ibm.com/garage)
+- > IBM Garage helps de-risk transformation while quickly scaling impact through its collaborative, value obsessed engagement model.
+- > IBM Garage aligns work to your biggest drivers of value, transparently tracks that value as it’s realized in each stage of a program 
+- > IBM Garage scales the new ways of working by bringing together the best of enterprise design thinking, agile development and DevSecOps practices, accelerated by generative AI tools from IBM and partners.
