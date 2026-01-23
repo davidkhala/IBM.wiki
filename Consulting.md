@@ -11,7 +11,7 @@
 
 ## Symatrix
 - HCM only
-## Applications Software Technology (AST)
+## Applications Software Technology ([AST](https://www.ibm.com/consulting/ast))
 
 
 # Tools
