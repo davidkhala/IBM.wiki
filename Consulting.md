@@ -10,9 +10,9 @@
   - e2e: strategy, design, deployment and support
 
 ## Symatrix
-- HCM only
+- HCM focus
 ## Applications Software Technology ([AST](https://www.ibm.com/consulting/ast))
-
+- Enterprise Resource Planning (ERP) modernization and public sector (i.e K-12 Edu. Center of Excellence) transformation focus
 
 # Tools
 - [Red Hat OpenShift Virtualization on OCI bare metal](https://www.ibm.com/downloads/documents/us-en/12f5a7380abbbe36)
