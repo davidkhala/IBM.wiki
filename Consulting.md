@@ -25,3 +25,10 @@
 - > IBM Garage helps de-risk transformation while quickly scaling impact through its collaborative, value obsessed engagement model.
 - > IBM Garage aligns work to your biggest drivers of value, transparently tracks that value as it’s realized in each stage of a program 
 - > IBM Garage scales the new ways of working by bringing together the best of enterprise design thinking, agile development and DevSecOps practices, accelerated by generative AI tools from IBM and partners.
+
+## IBM Garage Experience (IGX)
+- a program governance platform that helps you prioritize, align and transparently track your most critical initiatives and understand their value. 
+- a digital companion guiding and showing the IBM Garage value orchestration process.
+  - Identify value opportunities in minutes, not days, with generative AI assistants that help you create new ideas for process and experience improvements.
+  - Understand the value of your programs, broken down to the user feature level, as you deliver them.
+  - See your program’s throughput, blockers, delivery health and progress against the business case at a glance
