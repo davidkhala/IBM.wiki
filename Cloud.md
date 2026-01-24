@@ -2,3 +2,12 @@
 
 # Cloud Native Academy (CNA)
 [product page](https://www.ibm.com/products/cloud-native-academy)
+
+## Pricing
+Silver plan
+- USD 1260/user/year
+- Git, Linux, Docker Fundamentals, Docker for Developers, Kubernetes
+
+Gold plan
+- USD 1980/user/year
+- Kubernetes–Advanced II, Kubernetes–Security, Cloud Native Tools, Ansible, Terraform and GitLab.
