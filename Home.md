@@ -19,3 +19,5 @@ Trusted
 
 ## Sales culture
 > cultivate true salesmanship as a science
+- The key to sales is knowledge
+  - salespeople “were made, not born.” 
