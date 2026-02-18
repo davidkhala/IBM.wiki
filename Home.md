@@ -19,7 +19,7 @@ Trusted
 **Wild ducks**
 - > While leaders often shape companies in their own image, he championed a new breed of free-thinking worker capable of adapting to fast-changing markets, one who would buck company norms and respond to challenges with novel ideas and enthusiasm. He recognized, too, the company’s responsibility to encourage and nurture them. His son Watson Jr. called them “wild ducks” and made it a priority to “try not to tame them.”
 - Everyone has an opportunity to lead, whether it's as an individual developing a piece of a solution, or someone who is leading a team on assignment. You don't have to be a manager or senior leader to lead!
-
+- `How frequently do you use current market or industry insights to challenge and drive better business results?`
 ## Sales culture
 > cultivate true salesmanship as a science
 - The key to sales is knowledge
