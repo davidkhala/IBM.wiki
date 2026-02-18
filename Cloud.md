@@ -11,3 +11,5 @@ Silver plan
 Gold plan
 - USD 1980/user/year
 - Kubernetes–Advanced II, Kubernetes–Security, Cloud Native Tools, Ansible, Terraform and GitLab.
+# Cloud Paks
+> All IBM Cloud Paks, including Cloud Pak for Data are built on Red Hat OpenShift Container Platform
