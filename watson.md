@@ -9,3 +9,8 @@
 # Design
 Watson 从一开始到现在都是由 DeepQA 架构
 - 如今的 Watson 依然是个「大杂烩」，早期是自然语言处理与大规模数据集的分析，又加入了深度学习。
+
+# watsonx
+Position in AI stack
+<img width="764" height="312" alt="image" src="https://github.com/user-attachments/assets/5566f69b-912e-4ed4-9fe7-a0fafb42ce8e" />
+
