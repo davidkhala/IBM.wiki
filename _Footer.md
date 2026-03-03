@@ -1,0 +1,1 @@
+[Netezza](https://github.com/davidkhala/data-warehouse/wiki/Netezza)
