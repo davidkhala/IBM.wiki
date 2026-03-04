@@ -9,6 +9,10 @@ Welcome to the IBM wiki!
 
 > IBM MEANS SERVICE
 - > For every business, large or small, there is an International Business Machines product or service to help meet the needs of business administration.
+
+## external comments
+> If there is one company on earth that should be competent to index and preserve content, it's IBM ---- David C. Rankin (github.com/drankinatty)
+
 ## principals
 Trusted
 - It's not shying away from tough conversations, and creating a safe environment for debate to drive better outcomes.
