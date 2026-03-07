@@ -12,3 +12,4 @@
 
 # Community Edition
 released since 2019 年 6 月 27 日
+- [annoucement](https://www.ibm.com/new/announcements/ibm-db2-developer-community-edition)
