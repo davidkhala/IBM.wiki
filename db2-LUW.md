@@ -1,5 +1,6 @@
+
 DB2 LUW (Linux/Unix/Windows)
-- https://www.ibm.com/products/db2-database/pricing
+[price](https://www.ibm.com/products/db2-database/pricing)
 
 # AI Edition
 part of DB2 LUW
