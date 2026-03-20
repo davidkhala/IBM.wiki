@@ -1,5 +1,5 @@
 DB2 LUW (Linux/Unix/Windows)
-
+- https://www.ibm.com/products/db2-database/pricing
 
 # AI Edition
 part of DB2 LUW
@@ -15,8 +15,8 @@ part of DB2 LUW
 released in 2019 June 27
 - [annoucement](https://www.ibm.com/new/announcements/ibm-db2-developer-community-edition)
 - replacement of DB2 Express-C
-
+- Resource limits: 4 CPU cores, 16 GB Memory
 # DB2 Express-C
 - born in 2006 Jan 30
 - last release: 11.1 (2016)
-- up to 2 CPU core, 16 GB RAM
+- Resource limits: 2 CPU core, 16 GB RAM
