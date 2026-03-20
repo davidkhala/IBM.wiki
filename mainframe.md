@@ -7,6 +7,9 @@ z16:
 - it contains multiple **members** (aka. files)
 - **directory block**: **index or table of contents** of all the members inside the PDS.
   - a special area at the beginning of a PDS
-  - Each 
 
-PS
+
+
+# z/OS
+
+# z/Linux
