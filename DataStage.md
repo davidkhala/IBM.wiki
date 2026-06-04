@@ -7,3 +7,5 @@
 5. 2005: IBM 收购Ascential Software部分 (1.1B USD)
 
   
+## DataStage Anywhere
+standalone container image
