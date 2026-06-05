@@ -1,1 +1,1 @@
-https://myibm.ibm.com/products-services/containerlibrary
+[registry](https://myibm.ibm.com/products-services/containerlibrary)
