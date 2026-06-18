@@ -12,3 +12,8 @@ Compete
   - 比IBM更贵
   - 只能整个
 - VMWare vSAN
+
+## Content Aware Storage
+
+## Data Catalog
+Spectrum Discovery
