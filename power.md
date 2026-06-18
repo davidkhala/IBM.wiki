@@ -1,4 +1,5 @@
 Performance Optimization With Enhanced RISC (POWER)
+- tags: 小型机, midrange
 # History
 - 1970s: IBM 801 project: RISC arch
 - 1985: IBM ROMP (RT PC) 第一代商用 RISC 机
