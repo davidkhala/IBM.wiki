@@ -14,6 +14,6 @@ Compete
 - VMWare vSAN
 
 ## Content Aware Storage
-
+auto-vectorize
 ## Data Catalog
 Spectrum Discovery
