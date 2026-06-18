@@ -13,7 +13,10 @@ Compete
   - 只能整个
 - VMWare vSAN
 
-## Content Aware Storage
+## add-on: Content Aware Storage
 auto-vectorize
+
+Pricing
+- 需要单独买license的
 ## Data Catalog
 Spectrum Discovery
