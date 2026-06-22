@@ -21,9 +21,12 @@ CI
 The version control tool before git
 
 ## Deprecated: IBM Rational PurifyPlus
-Purify: 内存错误检测工具
-PureCoverage: 测试代码覆盖率
-Quantify: Profiling
+It includes
+- Purify: 内存错误检测工具
+- PureCoverage: 测试代码覆盖率
+- Quantify: Profiling
+
+这几个产品解决的问题后来被编译器直接干掉了。
 
 ## ClearQuest
 change and defect management
