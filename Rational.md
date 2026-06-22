@@ -23,7 +23,7 @@ The version control tool before git
 ## ClearQuest
 change and defect management
 - 后来被Jira, ServiceNow DevOps, Azure DevOps 代替
-## SoDA
+## Software Development Assistant (SoDA)
 后来发展成
 - Rational Publishing Engine
 - IBM Engineering Publishing
