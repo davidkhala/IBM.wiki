@@ -1,12 +1,30 @@
 # History
-Rational Rose
-- The tool of UML
 
 
 Rational 曾经想成为软件工程领域的 SAP，覆盖需求、设计、开发、测试、发布、运维整个生命周期；
 - 黄金时代：2000 - 2015
 - 后来 DevOps 和开源浪潮起来后，这套体系被拆散重组，变成了今天的 ELM、DevOps 和 Engineering 产品线。
 
+
+## Rational Rose
+The tool of UML
+
+## RequisitePro
+requirement management
+- Replaced by DOORS
+
+## ClearCase
+The version control tool before git
+
+## ClearQuest
+change and defect management
+- 后来被Jira, ServiceNow DevOps, Azure DevOps 代替
+## SoDA
+后来发展成
+- Rational Publishing Engine
+- IBM Engineering Publishing
+
+用于DOORS ->自动生成Word ->自动生成PDF
 
 # ELM
 
@@ -15,3 +33,8 @@ Rational 曾经想成为软件工程领域的 SAP，覆盖需求、设计、开�
 
 Docs
 - [8.2.2](https://www.ibm.com/docs/en/devops-deploy/8.2.2)
+
+Features
+- Application Release Automation (ARA)
+- Environment Promotion
+- Deployment Governance
