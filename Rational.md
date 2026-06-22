@@ -20,6 +20,11 @@ CI
 ## ClearCase
 The version control tool before git
 
+## Deprecated: IBM Rational PurifyPlus
+Purify: 内存错误检测工具
+PureCoverage: 测试代码覆盖率
+Quantify: Profiling
+
 ## ClearQuest
 change and defect management
 - 后来被Jira, ServiceNow DevOps, Azure DevOps 代替
@@ -44,6 +49,8 @@ Jazz 平台核心
 ## Rational Quality Manager (RQM)
 测试管理平台
 - 类似于TestRail, Zephyr
+- 源自TeamTest
+
 
 # IBM Engineering Lifecycle Management (ELM)
 
