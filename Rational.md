@@ -11,7 +11,7 @@ The tool of UML
 
 ## RequisitePro
 requirement management
-- Replaced by DOORS
+- Replaced by DOORS -> ELM
 
 ## ClearCase
 The version control tool before git
@@ -26,7 +26,14 @@ change and defect management
 
 用于DOORS ->自动生成Word ->自动生成PDF
 
-# ELM
+## Rational Team Concert (RTC)
+Jazz 平台核心
+- 功能覆盖Agile, Scrum, Source Control, Work Item, CI Build
+- 类似于Jira + Azure DevOps 
+
+
+# IBM Engineering Lifecycle Management (ELM)
+
 
 # DevOps
 > IBM DevOps Deploy is the new name of IBM UrbanCode Deploy from 8.0.0 onwards.
