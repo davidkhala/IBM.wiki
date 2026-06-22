@@ -13,6 +13,10 @@ The tool of UML
 requirement management
 - Replaced by DOORS -> ELM
 
+## Rational Build Forge
+CI
+- 类似于Jenkins
+
 ## ClearCase
 The version control tool before git
 
@@ -24,7 +28,12 @@ change and defect management
 - Rational Publishing Engine
 - IBM Engineering Publishing
 
+
 用于DOORS ->自动生成Word ->自动生成PDF
+- 属于ELM
+
+## Rhapsody
+Model Based Systems Engineering (MBSE)
 
 ## Rational Team Concert (RTC)
 Jazz 平台核心
@@ -32,12 +41,25 @@ Jazz 平台核心
 - 类似于Jira + Azure DevOps 
 
 
+## Rational Quality Manager (RQM)
+测试管理平台
+- 类似于TestRail, Zephyr
+
 # IBM Engineering Lifecycle Management (ELM)
 
 
-# DevOps
-> IBM DevOps Deploy is the new name of IBM UrbanCode Deploy from 8.0.0 onwards.
+# IBM Engineering Workflow Management (EWM)
+rebrand of Rational Team Concert
 
+# IBM Engineering Test Management (ETM)
+rebrand of Rational Quality Manager
+
+
+
+# DevOps
+
+## DevOps Deploy
+> IBM DevOps Deploy is the new name of IBM UrbanCode Deploy from 8.0.0 onwards.
 Docs
 - [8.2.2](https://www.ibm.com/docs/en/devops-deploy/8.2.2)
 
@@ -45,3 +67,6 @@ Features
 - Application Release Automation (ARA)
 - Environment Promotion
 - Deployment Governance
+
+## DevOps Release
+aka. UrbanCode Release
