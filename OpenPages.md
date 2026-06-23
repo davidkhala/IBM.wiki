@@ -2,7 +2,7 @@
 OpenPages Inc. acquired by IBM (2010)
 
 
-# 
+# OpenPages in watsonx.governance
 GRC Platform, support
 - Internal Audit
 - IT Governance
@@ -14,6 +14,3 @@ GRC Platform, support
 - Regulatory & Policy Compliance
 - ESG
 - Third Party Risk
-
-
-Part of watsonx.governance
