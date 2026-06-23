@@ -1,4 +1,9 @@
-GRC Platform support
+# History
+OpenPages Inc. acquired by IBM (2010)
+
+
+# 
+GRC Platform, support
 - Internal Audit
 - IT Governance
 - Model Risk (LLM) 
@@ -9,3 +14,6 @@ GRC Platform support
 - Regulatory & Policy Compliance
 - ESG
 - Third Party Risk
+
+
+Part of watsonx.governance
