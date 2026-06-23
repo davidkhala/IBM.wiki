@@ -8,3 +8,4 @@ GRC Platform support
 - Operation Risk
 - Regulatory & Policy Compliance
 - ESG
+- Third Party Risk
