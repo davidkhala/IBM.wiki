@@ -1,7 +1,7 @@
 GRC Platform support
 - Internal Audit
 - IT Governance
-- LLM Risk 
+- Model Risk (LLM) 
 - Data Privacy
 - Financial Controls
 - Business Continuity
