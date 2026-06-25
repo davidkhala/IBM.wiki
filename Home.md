@@ -1,4 +1,4 @@
-Welcome to the IBM wiki!
+> But IBM is always interested in inventing what’s next
 
 
 [红皮书目录](https://www.redbooks.ibm.com/)
