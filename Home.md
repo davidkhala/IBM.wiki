@@ -31,4 +31,4 @@ Trusted
   - salespeople “were made, not born.” 
 
 Clients for Life 
-- Success is not just about what we sell, but about the outcomes our clients achieve with IBM technology.
+- > Success is not just about what we sell, but about the outcomes our clients achieve with IBM technology.
