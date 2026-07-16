@@ -1,6 +1,5 @@
 > But IBM is always interested in inventing what’s next
 
-
 [红皮书目录](https://www.redbooks.ibm.com/)
 
 # Culture
@@ -9,6 +8,8 @@
 
 > IBM MEANS SERVICE
 - > For every business, large or small, there is an International Business Machines product or service to help meet the needs of business administration.
+
+> Our ambition is clear: to become the No.1 enterprise technology company
 
 ## external comments
 > If there is one company on earth that should be competent to index and preserve content, it's IBM ---- David C. Rankin (github.com/drankinatty)
@@ -28,3 +29,6 @@ Trusted
 > cultivate true salesmanship as a science
 - The key to sales is knowledge
   - salespeople “were made, not born.” 
+
+Clients for Life 
+- Success is not just about what we sell, but about the outcomes our clients achieve with IBM technology.
