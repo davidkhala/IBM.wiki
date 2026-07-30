@@ -1,5 +1,7 @@
 [Open_Source_SW_Support_SPL_May_2019.pdf](https://github.com/user-attachments/files/20184078/Open_Source_SW_Support_SPL_May_2019.pdf)
 
+> 云计算也是IBM在2007年开始推的，雄心勃勃地想要在中国建100朵云
+
 # Cloud Native Academy (CNA)
 [product page](https://www.ibm.com/products/cloud-native-academy)
 
