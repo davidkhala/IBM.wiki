@@ -36,3 +36,7 @@ Clients for Life
 ## Approval required
 ALWAYS REMEMBER
 - > IBM Bob is IBM's strategic agentic IDE for software development. Other agentic IDEs should not be used for development unless explicitly approved.
+
+# CTR History
+Computing-Tabulating-Recording Company（CTR）is born in 1911
+- producing 打卡钟（Time Recording），称重设备（Computing Scales），穿孔卡制表机（Tabulating Machines）
