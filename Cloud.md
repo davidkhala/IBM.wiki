@@ -15,3 +15,7 @@ Gold plan
 - Kubernetes–Advanced II, Kubernetes–Security, Cloud Native Tools, Ansible, Terraform and GitLab.
 # Cloud Paks
 > All IBM Cloud Paks, including Cloud Pak for Data are built on Red Hat OpenShift Container Platform
+
+# Satellite
+把 IBM Cloud 的服务扩展到你的数据中心、边缘、或其他云
+- 支持的产品：OpenShift, Cloud Paks, object storage, databases
