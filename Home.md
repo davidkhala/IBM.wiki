@@ -32,7 +32,7 @@ Trusted
 
 Clients for Life 
 - > Success is not just about what we sell, but about the outcomes our clients achieve with IBM technology.
-
+- > Nurturing client relationships is the responsibility of every IBMer.
 ## Approval required
 ALWAYS REMEMBER
 - > IBM Bob is IBM's strategic agentic IDE for software development. Other agentic IDEs should not be used for development unless explicitly approved.
