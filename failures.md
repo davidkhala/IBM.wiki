@@ -7,3 +7,6 @@
 Decided by IBM Open Cloud Architecture 战略团队
 - > IBM Bluemix is an implementation of IBM’s Open Cloud Architecture that uses Cloud Foundry.
 - IBM 是 OpenStack 与 Cloud Foundry 的主要企业贡献者之一
+
+# SaaS solutions
+> which is at the heart of IBM’s growth Strategy
