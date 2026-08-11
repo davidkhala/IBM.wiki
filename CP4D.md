@@ -1,5 +1,5 @@
 # Cloud Pak for data
-
+Released on Software Hub
 ## Base Service
 foundational data and AI capabilities, including
 - IBM Knowledge Catalog (IKC)
