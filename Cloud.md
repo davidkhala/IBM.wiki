@@ -19,3 +19,7 @@ Gold plan
 # Satellite
 把 IBM Cloud 的服务扩展到你的数据中心、边缘、或其他云
 - 支持的产品：OpenShift, Cloud Paks, object storage, databases
+
+# ROKS
+Red Hat OpenShift Kubernetes Service
+- only on IBM Cloud
