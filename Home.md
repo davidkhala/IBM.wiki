@@ -8,6 +8,7 @@
 
 > IBM MEANS SERVICE
 - > For every business, large or small, there is an International Business Machines product or service to help meet the needs of business administration.
+- Every October, IBM host "IBM Means Service Award" employee recognition program  
 
 > Our ambition is clear: to become the No.1 enterprise technology company
 
