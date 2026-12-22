@@ -15,7 +15,7 @@
 ## external comments
 > If there is one company on earth that should be competent to index and preserve content, it's IBM ---- David C. Rankin (github.com/drankinatty)
 
-从 SoftLayer、IBM Cloud，到 watsonx.ai 和 Model Gateway，似乎反复出现相似的模式：
+从 SoftLayer、IBM Cloud，到 watsonx.ai，似乎反复出现相似的模式：
 
 1. IBM 识别到一个重要的新技术市场。
 2. 投入研发资源，建立完整的企业级产品。
