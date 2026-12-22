@@ -25,6 +25,13 @@
 
 不是说企业级功能不重要。而是IBM 经常试图在产品尚未获得广泛采用之前，就提前收取企业级平台的溢价。
 
+正常的产品开发逻辑应该是：市场需求 → 产品设计 → 成本结构 → 定价 → 销售方式。
+
+但大型传统企业容易出现相反的情况：现有组织结构 → 既定成本 → 收入目标 → 定价 → 寻找愿意购买的客户。
+
+如果 IBM 的某些产品采用后一种方式，就会出现你观察到的现象：产品功能没有明显领先，但定价却要求客户支付企业级溢价。
+- 这可能是产品管理、销售激励和财务目标之间没有形成适合云原生市场的协调机制。
+
 ## principals
 Trusted
 - It's not shying away from tough conversations, and creating a safe environment for debate to drive better outcomes.
